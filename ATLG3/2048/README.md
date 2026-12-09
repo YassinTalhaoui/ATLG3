@@ -1,6 +1,6 @@
 # G54892-2048 🤩
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/2048_Monotonicity.png/180px-2048_Monotonicity.png" alt="My cool logo"/>
+<img src="[https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/2048_Monotonicity.png/180px-2048_Monotonicity.png](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJX3FGPH2oChnSga_9H6oFy51y_YF3DkhSRj4DKLHwhJtCxPaL6ft9KYw7kr3j3fJIdyYEQ9qiyPzpJwX_sHF6zuD0i1aTj8bBS3xbW1vCsQ&s=10)" alt="My cool logo"/>
 
 ## Author
 
